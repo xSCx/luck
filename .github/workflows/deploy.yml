@@ -2,7 +2,9 @@ name: Deploy Lucky Calendar
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - claude/lucky-calendar-ics-Vv9W1
   workflow_dispatch:
   schedule:
     # 每月1日自动重新生成
