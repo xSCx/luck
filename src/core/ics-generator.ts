@@ -7,18 +7,20 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { DailyFortune, generateEventTitle, generateEventDescription, getFortuneLevel } from './fortune-calculator';
 
-// ICS 文件头
-const ICS_HEADER = `BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//乙木命主//私人订制黄历//CN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:乙木命主·私人订制黄历
-X-WR-CALDESC:根据八字命理定制的个人运势日历
-X-WR-TIMEZONE:Asia/Shanghai`;
+// ICS 文件头 (每行必须以 CRLF 结尾)
+const ICS_HEADER_LINES = [
+  'BEGIN:VCALENDAR',
+  'VERSION:2.0',
+  'PRODID:-//YiWood//LuckCalendar//CN',
+  'CALSCALE:GREGORIAN',
+  'METHOD:PUBLISH',
+  'X-WR-CALNAME:YiWood Luck Calendar',
+  'X-WR-CALDESC:Personal Fortune Calendar',
+  'X-WR-TIMEZONE:Asia/Shanghai'
+];
 
 // ICS 文件尾
-const ICS_FOOTER = `END:VCALENDAR`;
+const ICS_FOOTER = 'END:VCALENDAR';
 
 /**
  * 转义 ICS 特殊字符
@@ -150,7 +152,7 @@ export function generateICS(fortunes: DailyFortune[]): string {
   const events = fortunes.map(f => generateEvent(f, timestamp));
 
   return [
-    ICS_HEADER,
+    ...ICS_HEADER_LINES,
     ...events,
     ICS_FOOTER
   ].join('\r\n');

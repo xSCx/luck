@@ -174,44 +174,31 @@ export function getFortuneStars(score: number): string {
 }
 
 /**
- * 生成日历事件描述
+ * 生成日历事件描述 (简化版，兼容 iPhone)
  */
 export function generateEventDescription(fortune: DailyFortune): string {
   const lines: string[] = [];
 
   // 基本信息
-  lines.push(`📅 农历: ${fortune.lunarInfo.lunarMonCN}${fortune.lunarInfo.lunarDayCN}`);
-  lines.push(`🐾 生肖: ${fortune.lunarInfo.zodiac}年`);
-  lines.push(`📿 干支: ${fortune.dayCyl}日`);
+  lines.push(`Lunar: ${fortune.lunarInfo.lunarMonCN}${fortune.lunarInfo.lunarDayCN}`);
+  lines.push(`GanZhi: ${fortune.dayCyl}`);
+  lines.push(`Score: ${fortune.totalScore} (${getFortuneLevel(fortune.totalScore)})`);
+  lines.push(`Risk: ${fortune.riskLevel}`);
   lines.push('');
-
-  // 运势评分
-  lines.push(`⭐ 运势: ${getFortuneStars(fortune.totalScore)} (${fortune.totalScore}分)`);
-  lines.push(`📊 等级: ${getFortuneLevel(fortune.totalScore)}`);
-  lines.push(`⚠️ 风险: ${fortune.riskLevel}`);
-  lines.push('');
-
-  // 每日解读
-  lines.push(`💡 ${fortune.description}`);
+  lines.push(fortune.description);
 
   if (fortune.specialWarning) {
     lines.push('');
-    lines.push(`🚨 警告: ${fortune.specialWarning}`);
-  }
-
-  if (fortune.stemWarning) {
-    lines.push(`⚡ ${fortune.stemWarning.replace('，', '')}`);
+    lines.push(`Warning: ${fortune.specialWarning}`);
   }
 
   lines.push('');
-  lines.push('━━━ 场景建议 ━━━');
+  lines.push('--- Advice ---');
 
   // 场景建议
   for (const scenario of fortune.scenarios) {
-    const emoji = scenario.rating === 'good' ? '✅' : scenario.rating === 'bad' ? '❌' : '⚪';
-    lines.push('');
-    lines.push(`${emoji} ${scenario.name}`);
-    lines.push(`   ${scenario.advice}`);
+    const mark = scenario.rating === 'good' ? '[+]' : scenario.rating === 'bad' ? '[-]' : '[=]';
+    lines.push(`${mark} ${scenario.name}: ${scenario.advice}`);
   }
 
   return lines.join('\n');
