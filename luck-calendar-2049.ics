@@ -1,0 +1,6067 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//YiWood//LuckCalendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YiWood Luck Calendar
+X-WR-CALDESC:Personal Fortune Calendar
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:20490101@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490101
+DTEND;VALUE=DATE:20490102
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 冬月廿八\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月廿八
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490102@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490102
+DTEND;VALUE=DATE:20490103
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 冬月廿九\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:冬月廿九
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490103@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490103
+DTEND;VALUE=DATE:20490104
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 冬月三十\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:冬月三十
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490104@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490104
+DTEND;VALUE=DATE:20490105
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 腊月初一\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:腊月初一
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490105@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490105
+DTEND;VALUE=DATE:20490106
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 腊月初二\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月初二
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490106@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490106
+DTEND;VALUE=DATE:20490107
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 腊月初三\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月初三
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490107@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490107
+DTEND;VALUE=DATE:20490108
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 腊月初四\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月初四
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490108@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490108
+DTEND;VALUE=DATE:20490109
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 腊月初五\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月初五
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490109@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490109
+DTEND;VALUE=DATE:20490110
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 腊月初六\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月初六
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490110@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490110
+DTEND;VALUE=DATE:20490111
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 腊月初七\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:腊月初七
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490111@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490111
+DTEND;VALUE=DATE:20490112
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 腊月初八\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月初八
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490112@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490112
+DTEND;VALUE=DATE:20490113
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 腊月初九\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月初九
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490113@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490113
+DTEND;VALUE=DATE:20490114
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 腊月初十\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月初十
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490114@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490114
+DTEND;VALUE=DATE:20490115
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 腊月十一\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:腊月十一
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490115@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490115
+DTEND;VALUE=DATE:20490116
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 腊月十二\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月十二
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490116@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490116
+DTEND;VALUE=DATE:20490117
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 腊月十三\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月十三
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490117@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490117
+DTEND;VALUE=DATE:20490118
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 腊月十四\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月十四
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490118@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490118
+DTEND;VALUE=DATE:20490119
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 腊月十五\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月十五
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490119@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490119
+DTEND;VALUE=DATE:20490120
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 腊月十六\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月十六
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490120@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490120
+DTEND;VALUE=DATE:20490121
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 腊月十七\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月十七
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490121@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490121
+DTEND;VALUE=DATE:20490122
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 腊月十八\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:腊月十八
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490122@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490122
+DTEND;VALUE=DATE:20490123
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 腊月十九\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:腊月十九
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490123@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490123
+DTEND;VALUE=DATE:20490124
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 腊月二十\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:腊月二十
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490124@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490124
+DTEND;VALUE=DATE:20490125
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 腊月廿一\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月廿一
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490125@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490125
+DTEND;VALUE=DATE:20490126
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 腊月廿二\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月廿二
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490126@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490126
+DTEND;VALUE=DATE:20490127
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 腊月廿三\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月廿三
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490127@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490127
+DTEND;VALUE=DATE:20490128
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 腊月廿四\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月廿四
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490128@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490128
+DTEND;VALUE=DATE:20490129
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 腊月廿五\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月廿五
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490129@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490129
+DTEND;VALUE=DATE:20490130
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 腊月廿六\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月廿六
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490130@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490130
+DTEND;VALUE=DATE:20490131
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 腊月廿七\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月廿七
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490131@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490131
+DTEND;VALUE=DATE:20490201
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 腊月廿八\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月廿八
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490201@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490201
+DTEND;VALUE=DATE:20490202
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 腊月廿九\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:腊月廿九
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490202@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490202
+DTEND;VALUE=DATE:20490203
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 正月初一\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月初一
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490203@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490203
+DTEND;VALUE=DATE:20490204
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 正月初二\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月初二
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490204@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490204
+DTEND;VALUE=DATE:20490205
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 正月初三\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月初三
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490205@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490205
+DTEND;VALUE=DATE:20490206
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 正月初四\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月初四
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490206@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490206
+DTEND;VALUE=DATE:20490207
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 正月初五\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月初五
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490207@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490207
+DTEND;VALUE=DATE:20490208
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 正月初六\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月初六
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490208@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490208
+DTEND;VALUE=DATE:20490209
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 正月初七\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月初七
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490209@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490209
+DTEND;VALUE=DATE:20490210
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 正月初八\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月初八
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490210@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490210
+DTEND;VALUE=DATE:20490211
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 正月初九\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:正月初九
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490211@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490211
+DTEND;VALUE=DATE:20490212
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 正月初十\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:正月初十
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490212@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490212
+DTEND;VALUE=DATE:20490213
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 正月十一\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月十一
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490213@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490213
+DTEND;VALUE=DATE:20490214
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 正月十二\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:正月十二
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490214@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490214
+DTEND;VALUE=DATE:20490215
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 正月十三\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月十三
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490215@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490215
+DTEND;VALUE=DATE:20490216
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 正月十四\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月十四
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490216@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490216
+DTEND;VALUE=DATE:20490217
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 正月十五\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月十五
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490217@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490217
+DTEND;VALUE=DATE:20490218
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 正月十六\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月十六
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490218@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490218
+DTEND;VALUE=DATE:20490219
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 正月十七\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月十七
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490219@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490219
+DTEND;VALUE=DATE:20490220
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 正月十八\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月十八
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490220@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490220
+DTEND;VALUE=DATE:20490221
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 正月十九\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月十九
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490221@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490221
+DTEND;VALUE=DATE:20490222
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 正月二十\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:正月二十
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490222@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490222
+DTEND;VALUE=DATE:20490223
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 正月廿一\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:正月廿一
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490223@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490223
+DTEND;VALUE=DATE:20490224
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 正月廿二\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月廿二
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490224@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490224
+DTEND;VALUE=DATE:20490225
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 正月廿三\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:正月廿三
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490225@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490225
+DTEND;VALUE=DATE:20490226
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 正月廿四\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:正月廿四
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490226@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490226
+DTEND;VALUE=DATE:20490227
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 正月廿五\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:正月廿五
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490227@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490227
+DTEND;VALUE=DATE:20490228
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 正月廿六\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:正月廿六
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490228@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490228
+DTEND;VALUE=DATE:20490301
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 正月廿七\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月廿七
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490301@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490301
+DTEND;VALUE=DATE:20490302
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 正月廿八\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:正月廿八
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490302@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490302
+DTEND;VALUE=DATE:20490303
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 正月廿九\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:正月廿九
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490303@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490303
+DTEND;VALUE=DATE:20490304
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 正月三十\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:正月三十
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490304@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490304
+DTEND;VALUE=DATE:20490305
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 二月初一\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月初一
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490305@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490305
+DTEND;VALUE=DATE:20490306
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 二月初二\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:二月初二
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490306@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490306
+DTEND;VALUE=DATE:20490307
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 二月初三\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:二月初三
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490307@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490307
+DTEND;VALUE=DATE:20490308
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 二月初四\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:二月初四
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490308@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490308
+DTEND;VALUE=DATE:20490309
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 二月初五\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:二月初五
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490309@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490309
+DTEND;VALUE=DATE:20490310
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 二月初六\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月初六
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490310@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490310
+DTEND;VALUE=DATE:20490311
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 二月初七\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月初七
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490311@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490311
+DTEND;VALUE=DATE:20490312
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 二月初八\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:二月初八
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490312@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490312
+DTEND;VALUE=DATE:20490313
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 二月初九\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:二月初九
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490313@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490313
+DTEND;VALUE=DATE:20490314
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 二月初十\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:二月初十
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490314@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490314
+DTEND;VALUE=DATE:20490315
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 二月十一\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月十一
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490315@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490315
+DTEND;VALUE=DATE:20490316
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 二月十二\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:二月十二
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490316@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490316
+DTEND;VALUE=DATE:20490317
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 二月十三\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月十三
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490317@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490317
+DTEND;VALUE=DATE:20490318
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 二月十四\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月十四
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490318@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490318
+DTEND;VALUE=DATE:20490319
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 二月十五\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月十五
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490319@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490319
+DTEND;VALUE=DATE:20490320
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 二月十六\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:二月十六
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490320@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490320
+DTEND;VALUE=DATE:20490321
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 二月十七\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:二月十七
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490321@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490321
+DTEND;VALUE=DATE:20490322
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 二月十八\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月十八
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490322@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490322
+DTEND;VALUE=DATE:20490323
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 二月十九\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:二月十九
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490323@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490323
+DTEND;VALUE=DATE:20490324
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 二月二十\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:二月二十
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490324@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490324
+DTEND;VALUE=DATE:20490325
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 二月廿一\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:二月廿一
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490325@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490325
+DTEND;VALUE=DATE:20490326
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 二月廿二\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月廿二
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490326@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490326
+DTEND;VALUE=DATE:20490327
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 二月廿三\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:二月廿三
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490327@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490327
+DTEND;VALUE=DATE:20490328
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 二月廿四\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:二月廿四
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490328@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490328
+DTEND;VALUE=DATE:20490329
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 二月廿五\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月廿五
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490329@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490329
+DTEND;VALUE=DATE:20490330
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 二月廿六\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月廿六
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490330@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490330
+DTEND;VALUE=DATE:20490331
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 二月廿七\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:二月廿七
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490331@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490331
+DTEND;VALUE=DATE:20490401
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 二月廿八\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:二月廿八
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490401@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490401
+DTEND;VALUE=DATE:20490402
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 二月廿九\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:二月廿九
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490402@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490402
+DTEND;VALUE=DATE:20490403
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 三月初一\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:三月初一
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490403@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490403
+DTEND;VALUE=DATE:20490404
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 三月初二\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月初二
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490404@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490404
+DTEND;VALUE=DATE:20490405
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 三月初三\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月初三
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490405@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490405
+DTEND;VALUE=DATE:20490406
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 三月初四\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月初四
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490406@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490406
+DTEND;VALUE=DATE:20490407
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 三月初五\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月初五
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490407@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490407
+DTEND;VALUE=DATE:20490408
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 三月初六\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月初六
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490408@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490408
+DTEND;VALUE=DATE:20490409
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 三月初七\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月初七
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490409@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490409
+DTEND;VALUE=DATE:20490410
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 三月初八\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月初八
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490410@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490410
+DTEND;VALUE=DATE:20490411
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 三月初九\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月初九
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490411@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490411
+DTEND;VALUE=DATE:20490412
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 三月初十\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:三月初十
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490412@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490412
+DTEND;VALUE=DATE:20490413
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 三月十一\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:三月十一
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490413@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490413
+DTEND;VALUE=DATE:20490414
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 三月十二\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月十二
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490414@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490414
+DTEND;VALUE=DATE:20490415
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 三月十三\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:三月十三
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490415@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490415
+DTEND;VALUE=DATE:20490416
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 三月十四\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月十四
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490416@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490416
+DTEND;VALUE=DATE:20490417
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 三月十五\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月十五
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490417@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490417
+DTEND;VALUE=DATE:20490418
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 三月十六\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月十六
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490418@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490418
+DTEND;VALUE=DATE:20490419
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 三月十七\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月十七
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490419@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490419
+DTEND;VALUE=DATE:20490420
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 三月十八\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月十八
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490420@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490420
+DTEND;VALUE=DATE:20490421
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 三月十九\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月十九
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490421@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490421
+DTEND;VALUE=DATE:20490422
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 三月二十\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月二十
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490422@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490422
+DTEND;VALUE=DATE:20490423
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 三月廿一\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:三月廿一
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490423@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490423
+DTEND;VALUE=DATE:20490424
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 三月廿二\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:三月廿二
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490424@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490424
+DTEND;VALUE=DATE:20490425
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 三月廿三\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月廿三
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490425@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490425
+DTEND;VALUE=DATE:20490426
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 三月廿四\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:三月廿四
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490426@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490426
+DTEND;VALUE=DATE:20490427
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 三月廿五\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:三月廿五
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490427@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490427
+DTEND;VALUE=DATE:20490428
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 三月廿六\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:三月廿六
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490428@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490428
+DTEND;VALUE=DATE:20490429
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 三月廿七\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:三月廿七
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490429@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490429
+DTEND;VALUE=DATE:20490430
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 三月廿八\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月廿八
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490430@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490430
+DTEND;VALUE=DATE:20490501
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 三月廿九\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:三月廿九
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490501@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490501
+DTEND;VALUE=DATE:20490502
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 三月三十\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:三月三十
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490502@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490502
+DTEND;VALUE=DATE:20490503
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 四月初一\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:四月初一
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490503@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490503
+DTEND;VALUE=DATE:20490504
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 四月初二\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月初二
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490504@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490504
+DTEND;VALUE=DATE:20490505
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 四月初三\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:四月初三
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490505@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490505
+DTEND;VALUE=DATE:20490506
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 四月初四\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:四月初四
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490506@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490506
+DTEND;VALUE=DATE:20490507
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 四月初五\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:四月初五
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490507@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490507
+DTEND;VALUE=DATE:20490508
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 四月初六\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:四月初六
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490508@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490508
+DTEND;VALUE=DATE:20490509
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 四月初七\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月初七
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490509@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490509
+DTEND;VALUE=DATE:20490510
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 四月初八\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月初八
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490510@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490510
+DTEND;VALUE=DATE:20490511
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 四月初九\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:四月初九
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490511@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490511
+DTEND;VALUE=DATE:20490512
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 四月初十\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:四月初十
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490512@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490512
+DTEND;VALUE=DATE:20490513
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 四月十一\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:四月十一
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490513@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490513
+DTEND;VALUE=DATE:20490514
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 四月十二\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月十二
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490514@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490514
+DTEND;VALUE=DATE:20490515
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 四月十三\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:四月十三
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490515@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490515
+DTEND;VALUE=DATE:20490516
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 四月十四\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月十四
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490516@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490516
+DTEND;VALUE=DATE:20490517
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 四月十五\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月十五
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490517@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490517
+DTEND;VALUE=DATE:20490518
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 四月十六\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月十六
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490518@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490518
+DTEND;VALUE=DATE:20490519
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 四月十七\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:四月十七
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490519@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490519
+DTEND;VALUE=DATE:20490520
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 四月十八\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:四月十八
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490520@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490520
+DTEND;VALUE=DATE:20490521
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 四月十九\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月十九
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490521@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490521
+DTEND;VALUE=DATE:20490522
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 四月二十\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:四月二十
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490522@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490522
+DTEND;VALUE=DATE:20490523
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 四月廿一\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:四月廿一
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490523@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490523
+DTEND;VALUE=DATE:20490524
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 四月廿二\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:四月廿二
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490524@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490524
+DTEND;VALUE=DATE:20490525
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 四月廿三\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月廿三
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490525@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490525
+DTEND;VALUE=DATE:20490526
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 四月廿四\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:四月廿四
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490526@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490526
+DTEND;VALUE=DATE:20490527
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 四月廿五\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:四月廿五
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490527@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490527
+DTEND;VALUE=DATE:20490528
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 四月廿六\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月廿六
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490528@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490528
+DTEND;VALUE=DATE:20490529
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 四月廿七\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月廿七
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490529@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490529
+DTEND;VALUE=DATE:20490530
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 四月廿八\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:四月廿八
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490530@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490530
+DTEND;VALUE=DATE:20490531
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 四月廿九\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:四月廿九
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490531@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490531
+DTEND;VALUE=DATE:20490601
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 五月初一\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:五月初一
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490601@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490601
+DTEND;VALUE=DATE:20490602
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 五月初二\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:五月初二
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490602@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490602
+DTEND;VALUE=DATE:20490603
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 五月初三\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月初三
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490603@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490603
+DTEND;VALUE=DATE:20490604
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 五月初四\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月初四
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490604@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490604
+DTEND;VALUE=DATE:20490605
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 五月初五\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月初五
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490605@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490605
+DTEND;VALUE=DATE:20490606
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 五月初六\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月初六
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490606@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490606
+DTEND;VALUE=DATE:20490607
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 五月初七\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月初七
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490607@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490607
+DTEND;VALUE=DATE:20490608
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 五月初八\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月初八
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490608@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490608
+DTEND;VALUE=DATE:20490609
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 五月初九\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月初九
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490609@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490609
+DTEND;VALUE=DATE:20490610
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 五月初十\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月初十
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490610@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490610
+DTEND;VALUE=DATE:20490611
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 五月十一\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:五月十一
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490611@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490611
+DTEND;VALUE=DATE:20490612
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 五月十二\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:五月十二
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490612@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490612
+DTEND;VALUE=DATE:20490613
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 五月十三\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月十三
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490613@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490613
+DTEND;VALUE=DATE:20490614
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 五月十四\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:五月十四
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490614@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490614
+DTEND;VALUE=DATE:20490615
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 五月十五\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月十五
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490615@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490615
+DTEND;VALUE=DATE:20490616
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 五月十六\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月十六
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490616@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490616
+DTEND;VALUE=DATE:20490617
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 五月十七\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月十七
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490617@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490617
+DTEND;VALUE=DATE:20490618
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 五月十八\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月十八
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490618@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490618
+DTEND;VALUE=DATE:20490619
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 五月十九\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月十九
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490619@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490619
+DTEND;VALUE=DATE:20490620
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 五月二十\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月二十
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490620@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490620
+DTEND;VALUE=DATE:20490621
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 五月廿一\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月廿一
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490621@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490621
+DTEND;VALUE=DATE:20490622
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 五月廿二\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:五月廿二
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490622@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490622
+DTEND;VALUE=DATE:20490623
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 五月廿三\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:五月廿三
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490623@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490623
+DTEND;VALUE=DATE:20490624
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 五月廿四\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月廿四
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490624@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490624
+DTEND;VALUE=DATE:20490625
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 五月廿五\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:五月廿五
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490625@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490625
+DTEND;VALUE=DATE:20490626
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 五月廿六\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:五月廿六
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490626@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490626
+DTEND;VALUE=DATE:20490627
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 五月廿七\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:五月廿七
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490627@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490627
+DTEND;VALUE=DATE:20490628
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 五月廿八\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:五月廿八
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490628@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490628
+DTEND;VALUE=DATE:20490629
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 五月廿九\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:五月廿九
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490629@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490629
+DTEND;VALUE=DATE:20490630
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 五月三十\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:五月三十
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490630@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490630
+DTEND;VALUE=DATE:20490701
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 六月初一\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月初一
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490701@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490701
+DTEND;VALUE=DATE:20490702
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 六月初二\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:六月初二
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490702@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490702
+DTEND;VALUE=DATE:20490703
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 六月初三\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月初三
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490703@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490703
+DTEND;VALUE=DATE:20490704
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 六月初四\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:六月初四
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490704@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490704
+DTEND;VALUE=DATE:20490705
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 六月初五\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:六月初五
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490705@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490705
+DTEND;VALUE=DATE:20490706
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 六月初六\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:六月初六
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490706@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490706
+DTEND;VALUE=DATE:20490707
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 六月初七\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月初七
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490707@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490707
+DTEND;VALUE=DATE:20490708
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 六月初八\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月初八
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490708@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490708
+DTEND;VALUE=DATE:20490709
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 六月初九\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月初九
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490709@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490709
+DTEND;VALUE=DATE:20490710
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 六月初十\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:六月初十
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490710@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490710
+DTEND;VALUE=DATE:20490711
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 六月十一\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:六月十一
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490711@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490711
+DTEND;VALUE=DATE:20490712
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 六月十二\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月十二
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490712@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490712
+DTEND;VALUE=DATE:20490713
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 六月十三\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月十三
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490713@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490713
+DTEND;VALUE=DATE:20490714
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 六月十四\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:六月十四
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490714@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490714
+DTEND;VALUE=DATE:20490715
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 六月十五\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月十五
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490715@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490715
+DTEND;VALUE=DATE:20490716
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 六月十六\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月十六
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490716@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490716
+DTEND;VALUE=DATE:20490717
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 六月十七\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月十七
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490717@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490717
+DTEND;VALUE=DATE:20490718
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 六月十八\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月十八
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490718@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490718
+DTEND;VALUE=DATE:20490719
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 六月十九\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月十九
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490719@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490719
+DTEND;VALUE=DATE:20490720
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 六月二十\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月二十
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490720@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490720
+DTEND;VALUE=DATE:20490721
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 六月廿一\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:六月廿一
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490721@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490721
+DTEND;VALUE=DATE:20490722
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 六月廿二\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:六月廿二
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490722@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490722
+DTEND;VALUE=DATE:20490723
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 六月廿三\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:六月廿三
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490723@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490723
+DTEND;VALUE=DATE:20490724
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 六月廿四\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月廿四
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490724@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490724
+DTEND;VALUE=DATE:20490725
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 六月廿五\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:六月廿五
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490725@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490725
+DTEND;VALUE=DATE:20490726
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 六月廿六\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:六月廿六
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490726@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490726
+DTEND;VALUE=DATE:20490727
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 六月廿七\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月廿七
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490727@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490727
+DTEND;VALUE=DATE:20490728
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 六月廿八\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月廿八
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490728@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490728
+DTEND;VALUE=DATE:20490729
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 六月廿九\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:六月廿九
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490729@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490729
+DTEND;VALUE=DATE:20490730
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 六月三十\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:六月三十
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490730@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490730
+DTEND;VALUE=DATE:20490731
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 七月初一\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:七月初一
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490731@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490731
+DTEND;VALUE=DATE:20490801
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 七月初二\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:七月初二
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490801@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490801
+DTEND;VALUE=DATE:20490802
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 七月初三\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月初三
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490802@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490802
+DTEND;VALUE=DATE:20490803
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 七月初四\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月初四
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490803@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490803
+DTEND;VALUE=DATE:20490804
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 七月初五\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月初五
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490804@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490804
+DTEND;VALUE=DATE:20490805
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 七月初六\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月初六
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490805@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490805
+DTEND;VALUE=DATE:20490806
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 七月初七\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:七月初七
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490806@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490806
+DTEND;VALUE=DATE:20490807
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 七月初八\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月初八
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490807@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490807
+DTEND;VALUE=DATE:20490808
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 七月初九\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:七月初九
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490808@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490808
+DTEND;VALUE=DATE:20490809
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 七月初十\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:七月初十
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490809@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490809
+DTEND;VALUE=DATE:20490810
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 七月十一\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:七月十一
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490810@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490810
+DTEND;VALUE=DATE:20490811
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 七月十二\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:七月十二
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490811@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490811
+DTEND;VALUE=DATE:20490812
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 七月十三\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月十三
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490812@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490812
+DTEND;VALUE=DATE:20490813
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 七月十四\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:七月十四
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490813@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490813
+DTEND;VALUE=DATE:20490814
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 七月十五\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月十五
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490814@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490814
+DTEND;VALUE=DATE:20490815
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 七月十六\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月十六
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490815@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490815
+DTEND;VALUE=DATE:20490816
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 七月十七\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月十七
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490816@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490816
+DTEND;VALUE=DATE:20490817
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 七月十八\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:七月十八
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490817@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490817
+DTEND;VALUE=DATE:20490818
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 七月十九\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:七月十九
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490818@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490818
+DTEND;VALUE=DATE:20490819
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 七月二十\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月二十
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490819@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490819
+DTEND;VALUE=DATE:20490820
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 七月廿一\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月廿一
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490820@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490820
+DTEND;VALUE=DATE:20490821
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 七月廿二\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:七月廿二
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490821@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490821
+DTEND;VALUE=DATE:20490822
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 七月廿三\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:七月廿三
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490822@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490822
+DTEND;VALUE=DATE:20490823
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 七月廿四\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月廿四
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490823@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490823
+DTEND;VALUE=DATE:20490824
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 七月廿五\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:七月廿五
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490824@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490824
+DTEND;VALUE=DATE:20490825
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 七月廿六\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:七月廿六
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490825@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490825
+DTEND;VALUE=DATE:20490826
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 七月廿七\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:七月廿七
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490826@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490826
+DTEND;VALUE=DATE:20490827
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 七月廿八\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:七月廿八
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490827@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490827
+DTEND;VALUE=DATE:20490828
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 七月廿九\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:七月廿九
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490828@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490828
+DTEND;VALUE=DATE:20490829
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 八月初一\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月初一
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490829@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490829
+DTEND;VALUE=DATE:20490830
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 八月初二\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:八月初二
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490830@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490830
+DTEND;VALUE=DATE:20490831
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 八月初三\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:八月初三
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490831@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490831
+DTEND;VALUE=DATE:20490901
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 八月初四\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月初四
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490901@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490901
+DTEND;VALUE=DATE:20490902
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 八月初五\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:八月初五
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490902@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490902
+DTEND;VALUE=DATE:20490903
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 八月初六\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:八月初六
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490903@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490903
+DTEND;VALUE=DATE:20490904
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 八月初七\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:八月初七
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490904@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490904
+DTEND;VALUE=DATE:20490905
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 八月初八\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:八月初八
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490905@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490905
+DTEND;VALUE=DATE:20490906
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 八月初九\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月初九
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490906@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490906
+DTEND;VALUE=DATE:20490907
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 八月初十\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月初十
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490907@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490907
+DTEND;VALUE=DATE:20490908
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 八月十一\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:八月十一
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490908@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490908
+DTEND;VALUE=DATE:20490909
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 八月十二\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:八月十二
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490909@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490909
+DTEND;VALUE=DATE:20490910
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 八月十三\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:八月十三
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490910@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490910
+DTEND;VALUE=DATE:20490911
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 八月十四\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月十四
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490911@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490911
+DTEND;VALUE=DATE:20490912
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 八月十五\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:八月十五
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490912@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490912
+DTEND;VALUE=DATE:20490913
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 八月十六\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月十六
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490913@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490913
+DTEND;VALUE=DATE:20490914
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 八月十七\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月十七
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490914@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490914
+DTEND;VALUE=DATE:20490915
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 八月十八\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月十八
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490915@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490915
+DTEND;VALUE=DATE:20490916
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 八月十九\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:八月十九
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490916@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490916
+DTEND;VALUE=DATE:20490917
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 八月二十\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:八月二十
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490917@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490917
+DTEND;VALUE=DATE:20490918
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 八月廿一\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月廿一
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490918@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490918
+DTEND;VALUE=DATE:20490919
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 八月廿二\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:八月廿二
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20490919@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490919
+DTEND;VALUE=DATE:20490920
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 八月廿三\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:八月廿三
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20490920@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490920
+DTEND;VALUE=DATE:20490921
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 八月廿四\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:八月廿四
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20490921@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490921
+DTEND;VALUE=DATE:20490922
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 八月廿五\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月廿五
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20490922@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490922
+DTEND;VALUE=DATE:20490923
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 八月廿六\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:八月廿六
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20490923@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490923
+DTEND;VALUE=DATE:20490924
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 八月廿七\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:八月廿七
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20490924@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490924
+DTEND;VALUE=DATE:20490925
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 八月廿八\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月廿八
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20490925@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490925
+DTEND;VALUE=DATE:20490926
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 八月廿九\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月廿九
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20490926@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490926
+DTEND;VALUE=DATE:20490927
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 八月三十\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:八月三十
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20490927@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490927
+DTEND;VALUE=DATE:20490928
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 九月初一\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月初一
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20490928@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490928
+DTEND;VALUE=DATE:20490929
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 九月初二\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:九月初二
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20490929@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490929
+DTEND;VALUE=DATE:20490930
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 九月初三\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:九月初三
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20490930@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20490930
+DTEND;VALUE=DATE:20491001
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 九月初四\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月初四
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491001@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491001
+DTEND;VALUE=DATE:20491002
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 九月初五\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月初五
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491002@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491002
+DTEND;VALUE=DATE:20491003
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 九月初六\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月初六
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491003@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491003
+DTEND;VALUE=DATE:20491004
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 九月初七\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月初七
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491004@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491004
+DTEND;VALUE=DATE:20491005
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 九月初八\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:九月初八
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491005@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491005
+DTEND;VALUE=DATE:20491006
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 九月初九\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月初九
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491006@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491006
+DTEND;VALUE=DATE:20491007
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 九月初十\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:九月初十
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491007@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491007
+DTEND;VALUE=DATE:20491008
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 九月十一\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:九月十一
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491008@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491008
+DTEND;VALUE=DATE:20491009
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 九月十二\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:九月十二
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491009@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491009
+DTEND;VALUE=DATE:20491010
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 九月十三\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:九月十三
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491010@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491010
+DTEND;VALUE=DATE:20491011
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 九月十四\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月十四
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491011@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491011
+DTEND;VALUE=DATE:20491012
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 九月十五\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:九月十五
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491012@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491012
+DTEND;VALUE=DATE:20491013
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 九月十六\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月十六
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491013@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491013
+DTEND;VALUE=DATE:20491014
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 九月十七\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月十七
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491014@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491014
+DTEND;VALUE=DATE:20491015
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 九月十八\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月十八
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491015@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491015
+DTEND;VALUE=DATE:20491016
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 九月十九\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:九月十九
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491016@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491016
+DTEND;VALUE=DATE:20491017
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 九月二十\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:九月二十
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491017@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491017
+DTEND;VALUE=DATE:20491018
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 九月廿一\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月廿一
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491018@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491018
+DTEND;VALUE=DATE:20491019
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 九月廿二\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月廿二
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491019@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491019
+DTEND;VALUE=DATE:20491020
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 九月廿三\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:九月廿三
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491020@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491020
+DTEND;VALUE=DATE:20491021
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 九月廿四\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:九月廿四
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491021@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491021
+DTEND;VALUE=DATE:20491022
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 九月廿五\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月廿五
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491022@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491022
+DTEND;VALUE=DATE:20491023
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 九月廿六\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:九月廿六
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491023@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491023
+DTEND;VALUE=DATE:20491024
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 九月廿七\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:九月廿七
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491024@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491024
+DTEND;VALUE=DATE:20491025
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 九月廿八\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:九月廿八
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491025@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491025
+DTEND;VALUE=DATE:20491026
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 九月廿九\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:九月廿九
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491026@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491026
+DTEND;VALUE=DATE:20491027
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 九月三十\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:九月三十
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491027@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491027
+DTEND;VALUE=DATE:20491028
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 十月初一\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月初一
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491028@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491028
+DTEND;VALUE=DATE:20491029
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 十月初二\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:十月初二
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491029@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491029
+DTEND;VALUE=DATE:20491030
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 十月初三\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:十月初三
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491030@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491030
+DTEND;VALUE=DATE:20491031
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 十月初四\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月初四
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491031@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491031
+DTEND;VALUE=DATE:20491101
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 十月初五\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:十月初五
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491101@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491101
+DTEND;VALUE=DATE:20491102
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 十月初六\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:十月初六
+X-DAY-CYL:庚辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491102@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491102
+DTEND;VALUE=DATE:20491103
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 十月初七\nGanZhi: 辛巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出克星，
+ 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:十月初七
+X-DAY-CYL:辛巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491103@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491103
+DTEND;VALUE=DATE:20491104
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 十月初八\nGanZhi: 壬午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:十月初八
+X-DAY-CYL:壬午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491104@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491104
+DTEND;VALUE=DATE:20491105
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 十月初九\nGanZhi: 癸未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月初九
+X-DAY-CYL:癸未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491105@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491105
+DTEND;VALUE=DATE:20491106
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 十月初十\nGanZhi: 甲申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月初十
+X-DAY-CYL:甲申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491106@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491106
+DTEND;VALUE=DATE:20491107
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 十月十一\nGanZhi: 乙酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:十月十一
+X-DAY-CYL:乙酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491107@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491107
+DTEND;VALUE=DATE:20491108
+SUMMARY:【燥土日·口干舌燥】 大凶
+DESCRIPTION:Lunar: 十月十二\nGanZhi: 丙戌\nScore: 1 (大凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:十月十二
+X-DAY-CYL:丙戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491108@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491108
+DTEND;VALUE=DATE:20491109
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 十月十三\nGanZhi: 丁亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:十月十三
+X-DAY-CYL:丁亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491109@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491109
+DTEND;VALUE=DATE:20491110
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 十月十四\nGanZhi: 戊子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月十四
+X-DAY-CYL:戊子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491110@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491110
+DTEND;VALUE=DATE:20491111
+SUMMARY:【财库日·也是个坑】 极凶
+DESCRIPTION:Lunar: 十月十五\nGanZhi: 己丑\nScore: 0 (极凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透
+ 出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:十月十五
+X-DAY-CYL:己丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491111@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491111
+DTEND;VALUE=DATE:20491112
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 十月十六\nGanZhi: 庚寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月十六
+X-DAY-CYL:庚寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491112@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491112
+DTEND;VALUE=DATE:20491113
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 十月十七\nGanZhi: 辛卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月十七
+X-DAY-CYL:辛卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491113@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491113
+DTEND;VALUE=DATE:20491114
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 十月十八\nGanZhi: 壬辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月十八
+X-DAY-CYL:壬辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491114@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491114
+DTEND;VALUE=DATE:20491115
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 十月十九\nGanZhi: 癸巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:十月十九
+X-DAY-CYL:癸巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491115@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491115
+DTEND;VALUE=DATE:20491116
+SUMMARY:【狂躁日·容易上头】 吉
+DESCRIPTION:Lunar: 十月二十\nGanZhi: 甲午\nScore: 4 (吉)\nRisk: 中\n\n火气太重泄乙木，身体容易累
+ ，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:十月二十
+X-DAY-CYL:甲午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491116@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491116
+DTEND;VALUE=DATE:20491117
+SUMMARY:【木库日·抱团取暖】 大吉
+DESCRIPTION:Lunar: 十月廿一\nGanZhi: 乙未\nScore: 5 (大吉)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼
+ ，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月廿一
+X-DAY-CYL:乙未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491117@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491117
+DTEND;VALUE=DATE:20491118
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 十月廿二\nGanZhi: 丙申\nScore: 0 (极凶)\nRisk: 高\n\n上级或规则给的压力很大，
+ 甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关
+ 节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:十月廿二
+X-DAY-CYL:丙申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491118@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491118
+DTEND;VALUE=DATE:20491119
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 十月廿三\nGanZhi: 丁酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌
+ ，这是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-]
+  社交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:十月廿三
+X-DAY-CYL:丁酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491119@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491119
+DTEND;VALUE=DATE:20491120
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 十月廿四\nGanZhi: 戊戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健
+ 身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:十月廿四
+X-DAY-CYL:戊戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491120@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491120
+DTEND;VALUE=DATE:20491121
+SUMMARY:【贵人日·万事顺遂】 平
+DESCRIPTION:Lunar: 十月廿五\nGanZhi: 己亥\nScore: 3 (平)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月廿五
+X-DAY-CYL:己亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491121@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491121
+DTEND;VALUE=DATE:20491122
+SUMMARY:【奶妈日·神清气爽】 平
+DESCRIPTION:Lunar: 十月廿六\nGanZhi: 庚子\nScore: 3 (平)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:十月廿六
+X-DAY-CYL:庚子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491122@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491122
+DTEND;VALUE=DATE:20491123
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 十月廿七\nGanZhi: 辛丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出
+ 克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:十月廿七
+X-DAY-CYL:辛丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491123@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491123
+DTEND;VALUE=DATE:20491124
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 十月廿八\nGanZhi: 壬寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月廿八
+X-DAY-CYL:壬寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491124@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491124
+DTEND;VALUE=DATE:20491125
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 十月廿九\nGanZhi: 癸卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:十月廿九
+X-DAY-CYL:癸卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491125@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491125
+DTEND;VALUE=DATE:20491126
+SUMMARY:【平庸日·财进财出】 大吉
+DESCRIPTION:Lunar: 冬月初一\nGanZhi: 甲辰\nScore: 5 (大吉)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不
+ 宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:5
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月初一
+X-DAY-CYL:甲辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491126@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491126
+DTEND;VALUE=DATE:20491127
+SUMMARY:【泄气日·劳心费神】 吉
+DESCRIPTION:Lunar: 冬月初二\nGanZhi: 乙巳\nScore: 4 (吉)\nRisk: 中\n\n食伤生财，看起来想法多，最
+ 后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧
+ ，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，不
+ 然肯定吵崩。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月初二
+X-DAY-CYL:乙巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491127@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491127
+DTEND;VALUE=DATE:20491128
+SUMMARY:【狂躁日·容易上头】 大凶
+DESCRIPTION:Lunar: 冬月初三\nGanZhi: 丙午\nScore: 1 (大凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:冬月初三
+X-DAY-CYL:丙午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491128@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491128
+DTEND;VALUE=DATE:20491129
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 冬月初四\nGanZhi: 丁未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:冬月初四
+X-DAY-CYL:丁未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491129@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491129
+DTEND;VALUE=DATE:20491130
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 冬月初五\nGanZhi: 戊申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[-
+ ] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝
+ 酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月初五
+X-DAY-CYL:戊申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491130@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491130
+DTEND;VALUE=DATE:20491201
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 冬月初六\nGanZhi: 己酉\nScore: -2 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星
+ ，今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出破财星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资:
+  多看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出破财星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-2
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月初六
+X-DAY-CYL:己酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491201@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491201
+DTEND;VALUE=DATE:20491202
+SUMMARY:【燥土日·口干舌燥】 极凶
+DESCRIPTION:Lunar: 冬月初七\nGanZhi: 庚戌\nScore: 0 (极凶)\nRisk: 中\n\n燥土不生木，今天去谈事很
+ 难谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身
+ : 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适
+ 合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月初七
+X-DAY-CYL:庚戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491202@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491202
+DTEND;VALUE=DATE:20491203
+SUMMARY:【贵人日·万事顺遂】 吉
+DESCRIPTION:Lunar: 冬月初八\nGanZhi: 辛亥\nScore: 4 (吉)\nRisk: 无\n\n乙木得长生，直觉最准，干啥
+ 都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲大
+ 重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，约
+ 会必成。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月初八
+X-DAY-CYL:辛亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491203@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491203
+DTEND;VALUE=DATE:20491204
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 冬月初九\nGanZhi: 壬子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月初九
+X-DAY-CYL:壬子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491204@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491204
+DTEND;VALUE=DATE:20491205
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 冬月初十\nGanZhi: 癸丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月初十
+X-DAY-CYL:癸丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491205@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491205
+DTEND;VALUE=DATE:20491206
+SUMMARY:【帝旺日·全场MVP】 大吉
+DESCRIPTION:Lunar: 冬月十一\nGanZhi: 甲寅\nScore: 7 (大吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋
+ 友给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极
+ 佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月十一
+X-DAY-CYL:甲寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491206@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491206
+DTEND;VALUE=DATE:20491207
+SUMMARY:【禄神日·社交爆棚】 大吉
+DESCRIPTION:Lunar: 冬月十二\nGanZhi: 乙卯\nScore: 6 (大吉)\nRisk: 中 (感情方面)\n\n本命根基，
+ 但这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 
+ 运动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看
+ 谁都顺眼，约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:6
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月十二
+X-DAY-CYL:乙卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491207@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491207
+DTEND;VALUE=DATE:20491208
+SUMMARY:【平庸日·财进财出】 凶
+DESCRIPTION:Lunar: 冬月十三\nGanZhi: 丙辰\nScore: 2 (凶)\nRisk: 低\n\n财运一般，会有不必要的花费
+ 。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:冬月十三
+X-DAY-CYL:丙辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491208@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491208
+DTEND;VALUE=DATE:20491209
+SUMMARY:【泄气日·劳心费神】 大凶
+DESCRIPTION:Lunar: 冬月十四\nGanZhi: 丁巳\nScore: 1 (大凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 无论别人说什么都别往心里去，
+ 不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:冬月十四
+X-DAY-CYL:丁巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491209@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491209
+DTEND;VALUE=DATE:20491210
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 冬月十五\nGanZhi: 戊午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不
+ 宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月十五
+X-DAY-CYL:戊午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491210@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491210
+DTEND;VALUE=DATE:20491211
+SUMMARY:【木库日·抱团取暖】 大凶
+DESCRIPTION:Lunar: 冬月十六\nGanZhi: 己未\nScore: 1 (大凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土
+ 但有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=
+ ] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约
+ 会/喝酒: 桃花运旺，看谁都顺眼，约会必成。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:冬月十六
+X-DAY-CYL:己未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491211@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491211
+DTEND;VALUE=DATE:20491212
+SUMMARY:【压力日·官杀混杂】 极凶
+DESCRIPTION:Lunar: 冬月十七\nGanZhi: 庚申\nScore: -1 (极凶)\nRisk: 高\n\n上级或规则给的压力很大
+ ，甚至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[-]
+  运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒:
+  适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月十七
+X-DAY-CYL:庚申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491212@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491212
+DTEND;VALUE=DATE:20491213
+SUMMARY:【七杀日·大凶防灾】 极凶
+DESCRIPTION:Lunar: 冬月十八\nGanZhi: 辛酉\nScore: -1 (极凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪
+ 崩溃，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，
+ 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 天干透出克星，关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多
+ 看少动，等待机会。\n[-] 社交/约会/喝酒: 天干透出克星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:-1
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月十八
+X-DAY-CYL:辛酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491213@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491213
+DTEND;VALUE=DATE:20491214
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 冬月十九\nGanZhi: 壬戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月十九
+X-DAY-CYL:壬戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491214@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491214
+DTEND;VALUE=DATE:20491215
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 冬月二十\nGanZhi: 癸亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月二十
+X-DAY-CYL:癸亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491215@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491215
+DTEND;VALUE=DATE:20491216
+SUMMARY:【奶妈日·神清气爽】 大吉
+DESCRIPTION:Lunar: 冬月廿一\nGanZhi: 甲子\nScore: 7 (大吉)\nRisk: 无\n\n印星护体，头脑极度清醒，
+ 焦虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜
+ 过量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:冬月廿一
+X-DAY-CYL:甲子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491216@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491216
+DTEND;VALUE=DATE:20491217
+SUMMARY:【财库日·也是个坑】 吉
+DESCRIPTION:Lunar: 冬月廿二\nGanZhi: 乙丑\nScore: 4 (吉)\nRisk: 高\n\n虽然是湿土养木，但这天和你
+ 的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩票
+ /麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接
+ 盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月廿二
+X-DAY-CYL:乙丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491217@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491217
+DTEND;VALUE=DATE:20491218
+SUMMARY:【帝旺日·全场MVP】 吉
+DESCRIPTION:Lunar: 冬月廿三\nGanZhi: 丙寅\nScore: 4 (吉)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:冬月廿三
+X-DAY-CYL:丙寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491218@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491218
+DTEND;VALUE=DATE:20491219
+SUMMARY:【禄神日·社交爆棚】 平
+DESCRIPTION:Lunar: 冬月廿四\nGanZhi: 丁卯\nScore: 3 (平)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:冬月廿四
+X-DAY-CYL:丁卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491219@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491219
+DTEND;VALUE=DATE:20491220
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 冬月廿五\nGanZhi: 戊辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出破财星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身:
+  适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:冬月廿五
+X-DAY-CYL:戊辰
+END:VEVENT
+BEGIN:VEVENT
+UID:20491220@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491220
+DTEND;VALUE=DATE:20491221
+SUMMARY:【泄气日·劳心费神】 极凶
+DESCRIPTION:Lunar: 冬月廿六\nGanZhi: 己巳\nScore: 0 (极凶)\nRisk: 中\n\n食伤生财，看起来想法多，
+ 最后落不着好，瞎忙。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有
+ 氧，不宜过量。\n[-] 股市/理财投资: 天干透出破财星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[-] 社交/约会/喝酒: 天干透出破财
+ 星，无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月廿六
+X-DAY-CYL:己巳
+END:VEVENT
+BEGIN:VEVENT
+UID:20491221@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491221
+DTEND;VALUE=DATE:20491222
+SUMMARY:【狂躁日·容易上头】 极凶
+DESCRIPTION:Lunar: 冬月廿七\nGanZhi: 庚午\nScore: 0 (极凶)\nRisk: 中\n\n火气太重泄乙木，身体容易
+ 累，心情容易烦。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 天干透出克星，标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜
+ 认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:0
+X-FORTUNE-LEVEL:极凶
+X-LUNAR-DATE:冬月廿七
+X-DAY-CYL:庚午
+END:VEVENT
+BEGIN:VEVENT
+UID:20491222@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491222
+DTEND;VALUE=DATE:20491223
+SUMMARY:【木库日·抱团取暖】 凶
+DESCRIPTION:Lunar: 冬月廿八\nGanZhi: 辛未\nScore: 2 (凶)\nRisk: 低\n\n属于亥卯未三合局，虽是土但
+ 有情意，利合作。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适
+ 合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:冬月廿八
+X-DAY-CYL:辛未
+END:VEVENT
+BEGIN:VEVENT
+UID:20491223@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491223
+DTEND;VALUE=DATE:20491224
+SUMMARY:【压力日·官杀混杂】 平
+DESCRIPTION:Lunar: 冬月廿九\nGanZhi: 壬申\nScore: 3 (平)\nRisk: 高\n\n上级或规则给的压力很大，甚
+ 至容易收罚单。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[-] 运动健身: 关节
+ 脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:冬月廿九
+X-DAY-CYL:壬申
+END:VEVENT
+BEGIN:VEVENT
+UID:20491224@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491224
+DTEND;VALUE=DATE:20491225
+SUMMARY:【七杀日·大凶防灾】 凶
+DESCRIPTION:Lunar: 冬月三十\nGanZhi: 癸酉\nScore: 2 (凶)\nRisk: 极高\n\n七杀攻身且自刑，情绪崩溃
+ ，甚至容易见血光。\n\nWarning: 本日务必全员静默！\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这
+ 是送财日，安心睡觉！\n[-] 运动健身: 关节脆弱易受伤，远离器械，还是去泡澡吧。\n[=] 股市/理财投资: 多看少动，等待机会。\n[-] 社
+ 交/约会/喝酒: 无论别人说什么都别往心里去，不然肯定吵崩。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:冬月三十
+X-DAY-CYL:癸酉
+END:VEVENT
+BEGIN:VEVENT
+UID:20491225@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491225
+DTEND;VALUE=DATE:20491226
+SUMMARY:【燥土日·口干舌燥】 吉
+DESCRIPTION:Lunar: 腊月初一\nGanZhi: 甲戌\nScore: 4 (吉)\nRisk: 中\n\n燥土不生木，今天去谈事很难
+ 谈成。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，
+ 不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月初一
+X-DAY-CYL:甲戌
+END:VEVENT
+BEGIN:VEVENT
+UID:20491226@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491226
+DTEND;VALUE=DATE:20491227
+SUMMARY:【贵人日·万事顺遂】 大吉
+DESCRIPTION:Lunar: 腊月初二\nGanZhi: 乙亥\nScore: 7 (大吉)\nRisk: 无\n\n乙木得长生，直觉最准，干
+ 啥都有人帮。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[+] 运动健身: 状态极佳，适合冲
+ 大重量，也是练腿的好日子。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[+] 社交/约会/喝酒: 桃花运旺，看谁都顺眼，
+ 约会必成。
+CATEGORIES:大吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:7
+X-FORTUNE-LEVEL:大吉
+X-LUNAR-DATE:腊月初二
+X-DAY-CYL:乙亥
+END:VEVENT
+BEGIN:VEVENT
+UID:20491227@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491227
+DTEND;VALUE=DATE:20491228
+SUMMARY:【奶妈日·神清气爽】 吉
+DESCRIPTION:Lunar: 腊月初三\nGanZhi: 丙子\nScore: 4 (吉)\nRisk: 无\n\n印星护体，头脑极度清醒，焦
+ 虑感消失。\n\n--- Advice ---\n[=] 打牌/彩票/麻将: 小输当赢，娱乐为主，别较真。\n[=] 运动健身: 适合做有氧，不宜过
+ 量。\n[+] 股市/理财投资: 头脑冷静，也是这周操作胜率最高的一天。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:吉日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:4
+X-FORTUNE-LEVEL:吉
+X-LUNAR-DATE:腊月初三
+X-DAY-CYL:丙子
+END:VEVENT
+BEGIN:VEVENT
+UID:20491228@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491228
+DTEND;VALUE=DATE:20491229
+SUMMARY:【财库日·也是个坑】 大凶
+DESCRIPTION:Lunar: 腊月初四\nGanZhi: 丁丑\nScore: 1 (大凶)\nRisk: 高\n\n虽然是湿土养木，但这天和
+ 你的月、日形成三合局（巳酉丑），是陷阱。\n\nWarning: 看似有钱赚，其实压力巨大。\n\n--- Advice ---\n[-] 打牌/彩
+ 票/麻将: 今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 适合做有氧，不宜过量。\n[-] 股市/理财投资: 标准的韭菜日，容易高位
+ 接盘，千万别打开账户。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月初四
+X-DAY-CYL:丁丑
+END:VEVENT
+BEGIN:VEVENT
+UID:20491229@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491229
+DTEND;VALUE=DATE:20491230
+SUMMARY:【帝旺日·全场MVP】 平
+DESCRIPTION:Lunar: 腊月初五\nGanZhi: 戊寅\nScore: 3 (平)\nRisk: 无\n\n生命力最旺的一天，兄弟朋友
+ 给力，尽管冲。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运动健身: 状态极佳
+ ，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:平日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:3
+X-FORTUNE-LEVEL:平
+X-LUNAR-DATE:腊月初五
+X-DAY-CYL:戊寅
+END:VEVENT
+BEGIN:VEVENT
+UID:20491230@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491230
+DTEND;VALUE=DATE:20491231
+SUMMARY:【禄神日·社交爆棚】 凶
+DESCRIPTION:Lunar: 腊月初六\nGanZhi: 己卯\nScore: 2 (凶)\nRisk: 中 (感情方面)\n\n本命根基，但
+ 这天容易和另一半拌嘴（卯酉冲）。\n\n--- Advice ---\n[+] 打牌/彩票/麻将: 手气火热，有如神助，可以大胆做庄。\n[+] 运
+ 动健身: 状态极佳，适合冲大重量，也是练腿的好日子。\n[=] 股市/理财投资: 多看少动，等待机会。\n[+] 社交/约会/喝酒: 桃花运旺，看谁
+ 都顺眼，约会必成。
+CATEGORIES:凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:2
+X-FORTUNE-LEVEL:凶
+X-LUNAR-DATE:腊月初六
+X-DAY-CYL:己卯
+END:VEVENT
+BEGIN:VEVENT
+UID:20491231@yiwood-luck-calendar
+DTSTAMP:20260126T085413Z
+DTSTART;VALUE=DATE:20491231
+DTEND;VALUE=DATE:20500101
+SUMMARY:【平庸日·财进财出】 大凶
+DESCRIPTION:Lunar: 腊月初七\nGanZhi: 庚辰\nScore: 1 (大凶)\nRisk: 低\n\n财运一般，会有不必要的花
+ 费。\n\n--- Advice ---\n[-] 打牌/彩票/麻将: 天干透出克星，今日绝不可打牌，这是送财日，安心睡觉！\n[=] 运动健身: 
+ 适合做有氧，不宜过量。\n[=] 股市/理财投资: 多看少动，等待机会。\n[=] 社交/约会/喝酒: 适合老友聚会，不宜认识新人。
+CATEGORIES:大凶日
+TRANSP:TRANSPARENT
+X-FORTUNE-SCORE:1
+X-FORTUNE-LEVEL:大凶
+X-LUNAR-DATE:腊月初七
+X-DAY-CYL:庚辰
+END:VEVENT
+END:VCALENDAR
