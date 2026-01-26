@@ -1,0 +1,26 @@
+{
+  "name": "yiwood-luck-calendar",
+  "version": "1.0.0",
+  "description": "乙木命主私人订制黄历 - 根据八字命理生成的个人运势日历",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "generate": "ts-node src/index.ts",
+    "clean": "rm -rf dist output"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:16963/git/xSCx/luck"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.0.10",
+    "chinese-days": "^1.5.4",
+    "ics": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

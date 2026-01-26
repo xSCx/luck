@@ -1,0 +1,157 @@
+{
+  "version": "2.0_CN",
+  "project_name": "乙木命主_私人订制黄历",
+  "user_meta": {
+    "命主": "1999年(己卯)生人",
+    "日元": "乙木 (身弱)",
+    "喜用神": ["水 (印)", "木 (比劫)"],
+    "忌神": ["土 (财多压身)", "金 (七杀克身)", "火 (泄气耗能)"],
+    "高危预警": ["巳酉丑三合(强金)", "卯酉冲(根基受损)", "酉酉自刑(自我折磨)"]
+  },
+  "heavenly_stems": {
+    "jia": { "name_cn": "甲", "element": "木", "score_delta": 2, "desc": "比肩助力，兄弟同心" },
+    "yi": { "name_cn": "乙", "element": "木", "score_delta": 2, "desc": "劫财帮身，朋友给力" },
+    "bing": { "name_cn": "丙", "element": "火", "score_delta": -1, "desc": "食神泄气，灵感多但累" },
+    "ding": { "name_cn": "丁", "element": "火", "score_delta": -1, "desc": "伤官外露，口舌是非" },
+    "wu": { "name_cn": "戊", "element": "土", "score_delta": -2, "desc": "偏财透出，破财之兆" },
+    "ji": { "name_cn": "己", "element": "土", "score_delta": -2, "desc": "正财外露，财多身弱" },
+    "geng": { "name_cn": "庚", "element": "金", "score_delta": -2, "desc": "七杀透出，压力山大" },
+    "xin": { "name_cn": "辛", "element": "金", "score_delta": -1, "desc": "正官管束，规矩约束" },
+    "ren": { "name_cn": "壬", "element": "水", "score_delta": 2, "desc": "偏印护体，贵人暗助" },
+    "gui": { "name_cn": "癸", "element": "水", "score_delta": 2, "desc": "正印加持，思路清晰" }
+  },
+  "earthly_branches_dict": {
+    "zi": {
+      "name_cn": "鼠 (子水)",
+      "score": 5,
+      "daily_tag": "【奶妈日·神清气爽】",
+      "desc": "印星护体，头脑极度清醒，焦虑感消失。",
+      "risk_level": "无"
+    },
+    "chou": {
+      "name_cn": "牛 (丑土)",
+      "score": 2,
+      "daily_tag": "【财库日·也是个坑】",
+      "desc": "虽然是湿土养木，但这天和你的月、日形成三合局（巳酉丑），是陷阱。",
+      "risk_level": "高",
+      "special_warning": "看似有钱赚，其实压力巨大。"
+    },
+    "yin": {
+      "name_cn": "虎 (寅木)",
+      "score": 5,
+      "daily_tag": "【帝旺日·全场MVP】",
+      "desc": "生命力最旺的一天，兄弟朋友给力，尽管冲。",
+      "risk_level": "无"
+    },
+    "mao": {
+      "name_cn": "兔 (卯木)",
+      "score": 4,
+      "daily_tag": "【禄神日·社交爆棚】",
+      "desc": "本命根基，但这天容易和另一半拌嘴（卯酉冲）。",
+      "risk_level": "中 (感情方面)"
+    },
+    "chen": {
+      "name_cn": "龙 (辰土)",
+      "score": 3,
+      "daily_tag": "【平庸日·财进财出】",
+      "desc": "财运一般，会有不必要的花费。",
+      "risk_level": "低"
+    },
+    "si": {
+      "name_cn": "蛇 (巳火)",
+      "score": 2,
+      "daily_tag": "【泄气日·劳心费神】",
+      "desc": "食伤生财，看起来想法多，最后落不着好，瞎忙。",
+      "risk_level": "中"
+    },
+    "wu": {
+      "name_cn": "马 (午火)",
+      "score": 2,
+      "daily_tag": "【狂躁日·容易上头】",
+      "desc": "火气太重泄乙木，身体容易累，心情容易烦。",
+      "risk_level": "中"
+    },
+    "wei": {
+      "name_cn": "羊 (未土)",
+      "score": 3,
+      "daily_tag": "【木库日·抱团取暖】",
+      "desc": "属于亥卯未三合局，虽是土但有情意，利合作。",
+      "risk_level": "低"
+    },
+    "shen": {
+      "name_cn": "猴 (申金)",
+      "score": 1,
+      "daily_tag": "【压力日·官杀混杂】",
+      "desc": "上级或规则给的压力很大，甚至容易收罚单。",
+      "risk_level": "高"
+    },
+    "you": {
+      "name_cn": "鸡 (酉金)",
+      "score": 0,
+      "daily_tag": "【七杀日·大凶防灾】",
+      "desc": "七杀攻身且自刑，情绪崩溃，甚至容易见血光。",
+      "risk_level": "极高",
+      "special_warning": "本日务必全员静默！"
+    },
+    "xu": {
+      "name_cn": "狗 (戌土)",
+      "score": 2,
+      "daily_tag": "【燥土日·口干舌燥】",
+      "desc": "燥土不生木，今天去谈事很难谈成。",
+      "risk_level": "中"
+    },
+    "hai": {
+      "name_cn": "猪 (亥水)",
+      "score": 5,
+      "daily_tag": "【贵人日·万事顺遂】",
+      "desc": "乙木得长生，直觉最准，干啥都有人帮。",
+      "risk_level": "无"
+    }
+  },
+  "scenarios": {
+    "gambling": {
+      "activity_name": "打牌/彩票/麻将",
+      "logic_type": "比劫帮身胜财，身弱逢财必输",
+      "advice": {
+        "good": "手气火热，有如神助，可以大胆做庄。",
+        "neutral": "小输当赢，娱乐为主，别较真。",
+        "bad": "今日绝不可打牌，这是送财日，安心睡觉！"
+      },
+      "good_days": ["yin", "mao"],
+      "bad_days": ["chou", "chen", "xu", "wei", "you", "shen"]
+    },
+    "fitness": {
+      "activity_name": "运动健身",
+      "logic_type": "金克木伤筋骨，水生木利养生",
+      "advice": {
+        "good": "状态极佳，适合冲大重量，也是练腿的好日子。",
+        "neutral": "适合做有氧，不宜过量。",
+        "bad": "关节脆弱易受伤，远离器械，还是去泡澡吧。"
+      },
+      "good_days": ["yin", "mao", "hai"],
+      "bad_days": ["you", "shen"]
+    },
+    "investment": {
+      "activity_name": "股市/理财投资",
+      "logic_type": "印旺利判断，火土旺容易冲动接盘",
+      "advice": {
+        "good": "头脑冷静，也是这周操作胜率最高的一天。",
+        "neutral": "多看少动，等待机会。",
+        "bad": "标准的韭菜日，容易高位接盘，千万别打开账户。"
+      },
+      "good_days": ["zi", "hai"],
+      "bad_days": ["si", "wu", "chou", "wei", "xu"]
+    },
+    "social": {
+      "activity_name": "社交/约会/喝酒",
+      "logic_type": "合主情缘，冲主吵架",
+      "advice": {
+        "good": "桃花运旺，看谁都顺眼，约会必成。",
+        "neutral": "适合老友聚会，不宜认识新人。",
+        "bad": "无论别人说什么都别往心里去，不然肯定吵崩。"
+      },
+      "good_days": ["hai", "wei", "mao"],
+      "bad_days": ["you", "si"]
+    }
+  }
+}
