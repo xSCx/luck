@@ -180,20 +180,19 @@ export function generateEventDescription(fortune: DailyFortune): string {
   const lines: string[] = [];
 
   // 基本信息
-  lines.push(`Lunar: ${fortune.lunarInfo.lunarMonCN}${fortune.lunarInfo.lunarDayCN}`);
-  lines.push(`GanZhi: ${fortune.dayCyl}`);
-  lines.push(`Score: ${fortune.totalScore} (${getFortuneLevel(fortune.totalScore)})`);
-  lines.push(`Risk: ${fortune.riskLevel}`);
+  lines.push(`日期: ${fortune.lunarInfo.lunarMonCN}${fortune.lunarInfo.lunarDayCN} ${fortune.dayCyl}日`);
+  lines.push(`运势: ${fortune.totalScore}分 (${getFortuneLevel(fortune.totalScore)})`);
+  lines.push(`风险: ${fortune.riskLevel}`);
   lines.push('');
   lines.push(fortune.description);
 
   if (fortune.specialWarning) {
     lines.push('');
-    lines.push(`Warning: ${fortune.specialWarning}`);
+    lines.push(`警告: ${fortune.specialWarning}`);
   }
 
   lines.push('');
-  lines.push('--- Advice ---');
+  lines.push('--- 场景建议 ---');
 
   // 场景建议
   for (const scenario of fortune.scenarios) {
