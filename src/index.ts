@@ -127,6 +127,22 @@ async function main() {
     console.log(`      - ${year}: ${path.basename(filePath)}`);
   }
 
+  // 生成按10年分割的文件
+  console.log('   📁 生成十年期文件...');
+  const decades = [2026, 2030, 2040, 2050, 2060, 2070, 2080, 2090];
+  for (let i = 0; i < decades.length; i++) {
+    const startYear = decades[i];
+    const endYear = i < decades.length - 1 ? decades[i + 1] : 2100;
+    const decadeFortunes = fortunes.filter(f => {
+      const year = parseInt(f.date.substring(0, 4));
+      return year >= startYear && year < endYear;
+    });
+    const decadeContent = generateICS(decadeFortunes);
+    const decadeFile = path.join(OUTPUT_DIR, `luck-calendar-${startYear}-${endYear - 1}.ics`);
+    writeICSFile(decadeContent, decadeFile);
+    console.log(`      - ${startYear}-${endYear - 1}: ${path.basename(decadeFile)}`);
+  }
+
   console.log();
   console.log('═══════════════════════════════════════════════════════');
   console.log('                    🎉 生成完成!');
