@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YiWood Luck Calendar</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #0f0f23 100%);
+            color: #eee;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        header { text-align: center; padding: 40px 20px; }
+        h1 { font-size: 2rem; color: #ffd700; margin-bottom: 10px; }
+        .card {
+            background: #16213e;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .card h2 { color: #ff6b8a; margin-bottom: 16px; }
+        .url-box {
+            background: rgba(0,0,0,0.3);
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-family: monospace;
+            word-break: break-all;
+            margin: 10px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            margin: 5px;
+        }
+        .file-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+            gap: 8px;
+            margin-top: 16px;
+        }
+        .file-link {
+            display: block;
+            background: rgba(255,255,255,0.05);
+            padding: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #eee;
+            text-align: center;
+        }
+        .file-link:hover { background: rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YiWood Luck Calendar</h1>
+            <p>Personal Fortune Calendar (2026-2100)</p>
+        </header>
+
+        <div class="card">
+            <h2>Subscribe</h2>
+            <p>Full calendar URL:</p>
+            <div class="url-box" id="url">https://YOUR_USERNAME.github.io/luck/luck-calendar-full.ics</div>
+            <p style="margin-top:15px"><strong>iPhone:</strong> Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar</p>
+            <p style="margin-top:10px"><strong>Mac:</strong> Calendar → File → New Calendar Subscription</p>
+        </div>
+
+        <div class="card">
+            <h2>Download by Year</h2>
+            <div class="file-grid" id="files"></div>
+        </div>
+    </div>
+    <script>
+        const files = document.getElementById('files');
+        for (let y = 2026; y < 2100; y++) {
+            const a = document.createElement('a');
+            a.href = `luck-calendar-${y}.ics`;
+            a.className = 'file-link';
+            a.textContent = y;
+            a.download = `luck-calendar-${y}.ics`;
+            files.appendChild(a);
+        }
+    </script>
+</body>
+</html>
