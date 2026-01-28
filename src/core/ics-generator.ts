@@ -5,22 +5,19 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { DailyFortune, generateEventTitle, generateEventDescription, getFortuneLevel } from './fortune-calculator';
+import {
+  DailyFortune,
+  FortuneCalculator,
+  generateEventTitle,
+  generateEventDescription
+} from './fortune-calculator';
+import { CalendarMetaConfig } from '../config/types';
 
-// ICS 文件头 (每行必须以 CRLF 结尾)
-const ICS_HEADER_LINES = [
-  'BEGIN:VCALENDAR',
-  'VERSION:2.0',
-  'PRODID:-//YiWood//LuckCalendar//CN',
-  'CALSCALE:GREGORIAN',
-  'METHOD:PUBLISH',
-  'X-WR-CALNAME:YiWood Luck Calendar',
-  'X-WR-CALDESC:Personal Fortune Calendar',
-  'X-WR-TIMEZONE:Asia/Shanghai'
-];
-
-// ICS 文件尾
-const ICS_FOOTER = 'END:VCALENDAR';
+// 默认日历元数据
+const DEFAULT_CALENDAR_META: CalendarMetaConfig = {
+  prodid: '-//YiWood//LuckCalendar//CN',
+  timezone: 'Asia/Shanghai'
+};
 
 /**
  * 转义 ICS 特殊字符
@@ -65,7 +62,11 @@ function getICSTimestamp(): string {
 /**
  * 根据分数获取颜色分类
  */
-function getColorCategory(score: number): string {
+function getColorCategory(score: number, calculator?: FortuneCalculator): string {
+  if (calculator) {
+    return calculator.getFortuneLevel(score) + '日';
+  }
+  // 默认分类
   if (score >= 5) return '大吉日';
   if (score >= 4) return '吉日';
   if (score >= 3) return '平日';
@@ -100,17 +101,33 @@ function foldLine(line: string): string {
 }
 
 /**
+ * 获取下一天的日期
+ */
+function getNextDate(dateStr: string): string {
+  const date = new Date(dateStr);
+  date.setDate(date.getDate() + 1);
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+/**
  * 生成单个日历事件
  */
-function generateEvent(fortune: DailyFortune, timestamp: string): string {
+function generateEvent(
+  fortune: DailyFortune,
+  timestamp: string,
+  calculator: FortuneCalculator
+): string {
   const dateStr = formatICSDate(fortune.date);
   const nextDate = getNextDate(fortune.date);
   const nextDateStr = formatICSDate(nextDate);
 
-  const title = generateEventTitle(fortune);
-  const description = generateEventDescription(fortune);
-  const category = getColorCategory(fortune.totalScore);
-  const level = getFortuneLevel(fortune.totalScore);
+  const title = generateEventTitle(fortune, calculator);
+  const description = generateEventDescription(fortune, calculator);
+  const category = getColorCategory(fortune.totalScore, calculator);
+  const level = calculator.getFortuneLevel(fortune.totalScore);
 
   const lines = [
     'BEGIN:VEVENT',
@@ -133,26 +150,43 @@ function generateEvent(fortune: DailyFortune, timestamp: string): string {
 }
 
 /**
- * 获取下一天的日期
+ * 生成 ICS 文件头
  */
-function getNextDate(dateStr: string): string {
-  const date = new Date(dateStr);
-  date.setDate(date.getDate() + 1);
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const day = String(date.getDate()).padStart(2, '0');
-  return `${year}-${month}-${day}`;
+function generateICSHeader(calendarMeta?: CalendarMetaConfig): string[] {
+  const meta = calendarMeta || DEFAULT_CALENDAR_META;
+  return [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    `PRODID:${meta.prodid}`,
+    'CALSCALE:GREGORIAN',
+    'METHOD:PUBLISH',
+    'X-WR-CALNAME:YiWood Luck Calendar',
+    'X-WR-CALDESC:Personal Fortune Calendar',
+    `X-WR-TIMEZONE:${meta.timezone}`
+  ];
+}
+
+// ICS 文件尾
+const ICS_FOOTER = 'END:VCALENDAR';
+
+export interface ICSGeneratorOptions {
+  calculator: FortuneCalculator;
+  calendarMeta?: CalendarMetaConfig;
 }
 
 /**
  * 生成完整的 ICS 日历文件
  */
-export function generateICS(fortunes: DailyFortune[]): string {
+export function generateICS(
+  fortunes: DailyFortune[],
+  options: ICSGeneratorOptions
+): string {
+  const { calculator, calendarMeta } = options;
   const timestamp = getICSTimestamp();
-  const events = fortunes.map(f => generateEvent(f, timestamp));
+  const events = fortunes.map(f => generateEvent(f, timestamp, calculator));
 
   return [
-    ...ICS_HEADER_LINES,
+    ...generateICSHeader(calendarMeta),
     ...events,
     ICS_FOOTER
   ].join('\r\n');
@@ -174,7 +208,8 @@ export function writeICSFile(content: string, outputPath: string): void {
  */
 export function generateYearlyICS(
   fortunes: DailyFortune[],
-  outputDir: string
+  outputDir: string,
+  options: ICSGeneratorOptions
 ): Map<number, string> {
   const byYear = new Map<number, DailyFortune[]>();
 
@@ -191,10 +226,41 @@ export function generateYearlyICS(
 
   // 为每年生成文件
   for (const [year, yearFortunes] of byYear) {
-    const content = generateICS(yearFortunes);
+    const content = generateICS(yearFortunes, options);
     const filePath = path.join(outputDir, `luck-calendar-${year}.ics`);
     writeICSFile(content, filePath);
     files.set(year, filePath);
+  }
+
+  return files;
+}
+
+/**
+ * 生成按十年分割的 ICS 文件
+ */
+export function generateDecadeICS(
+  fortunes: DailyFortune[],
+  outputDir: string,
+  options: ICSGeneratorOptions,
+  decadeBoundaries: number[]
+): Map<string, string> {
+  const files = new Map<string, string>();
+
+  for (let i = 0; i < decadeBoundaries.length; i++) {
+    const startYear = decadeBoundaries[i];
+    const endYear = i < decadeBoundaries.length - 1 ? decadeBoundaries[i + 1] : 2100;
+
+    const decadeFortunes = fortunes.filter(f => {
+      const year = parseInt(f.date.substring(0, 4));
+      return year >= startYear && year < endYear;
+    });
+
+    if (decadeFortunes.length === 0) continue;
+
+    const content = generateICS(decadeFortunes, options);
+    const filePath = path.join(outputDir, `luck-calendar-${startYear}-${endYear - 1}.ics`);
+    writeICSFile(content, filePath);
+    files.set(`${startYear}-${endYear - 1}`, filePath);
   }
 
   return files;

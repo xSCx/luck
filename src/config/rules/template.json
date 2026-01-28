@@ -1,0 +1,212 @@
+{
+  "$schema": "../rules.schema.json",
+  "version": "2.0",
+  "name": "自定义规则集模板",
+  "description": "请根据您的八字信息修改此模板",
+
+  "user_meta": {
+    "name": "您的名字",
+    "birth_info": "出生年份信息",
+    "day_master": {
+      "element": "木/火/土/金/水",
+      "stem": "甲/乙/丙/丁/戊/己/庚/辛/壬/癸",
+      "strength": "身强/身弱/中和"
+    },
+    "favorable": ["喜用神1", "喜用神2"],
+    "unfavorable": ["忌神1", "忌神2"],
+    "warnings": ["特殊组合警告"]
+  },
+
+  "scoring": {
+    "score_range": {
+      "min": -2,
+      "max": 7
+    },
+    "fortune_levels": [
+      { "min_score": 5, "label": "大吉", "color": "#22c55e" },
+      { "min_score": 4, "label": "吉", "color": "#84cc16" },
+      { "min_score": 3, "label": "平", "color": "#eab308" },
+      { "min_score": 2, "label": "凶", "color": "#f97316" },
+      { "min_score": 1, "label": "大凶", "color": "#ef4444" },
+      { "min_score": -999, "label": "极凶", "color": "#991b1b" }
+    ]
+  },
+
+  "stem_warnings": {
+    "enabled": true,
+    "threshold": 2,
+    "rules": [
+      {
+        "condition": { "elements": ["土"] },
+        "warning": "天干透出财星，"
+      },
+      {
+        "condition": { "elements": ["金"] },
+        "warning": "天干透出官杀星，"
+      }
+    ]
+  },
+
+  "heavenly_stems": {
+    "jia": { "name_cn": "甲", "element": "木", "score_delta": 0, "desc": "甲木日，请根据您的日元调整分数" },
+    "yi": { "name_cn": "乙", "element": "木", "score_delta": 0, "desc": "乙木日" },
+    "bing": { "name_cn": "丙", "element": "火", "score_delta": 0, "desc": "丙火日" },
+    "ding": { "name_cn": "丁", "element": "火", "score_delta": 0, "desc": "丁火日" },
+    "wu": { "name_cn": "戊", "element": "土", "score_delta": 0, "desc": "戊土日" },
+    "ji": { "name_cn": "己", "element": "土", "score_delta": 0, "desc": "己土日" },
+    "geng": { "name_cn": "庚", "element": "金", "score_delta": 0, "desc": "庚金日" },
+    "xin": { "name_cn": "辛", "element": "金", "score_delta": 0, "desc": "辛金日" },
+    "ren": { "name_cn": "壬", "element": "水", "score_delta": 0, "desc": "壬水日" },
+    "gui": { "name_cn": "癸", "element": "水", "score_delta": 0, "desc": "癸水日" }
+  },
+
+  "earthly_branches": {
+    "zi": {
+      "name_cn": "鼠 (子水)",
+      "element": "水",
+      "score": 3,
+      "daily_tag": "【子水日】",
+      "desc": "子水日，请根据您的喜忌调整分数和描述",
+      "risk_level": "低"
+    },
+    "chou": {
+      "name_cn": "牛 (丑土)",
+      "element": "土",
+      "score": 3,
+      "daily_tag": "【丑土日】",
+      "desc": "丑土日",
+      "risk_level": "低"
+    },
+    "yin": {
+      "name_cn": "虎 (寅木)",
+      "element": "木",
+      "score": 3,
+      "daily_tag": "【寅木日】",
+      "desc": "寅木日",
+      "risk_level": "低"
+    },
+    "mao": {
+      "name_cn": "兔 (卯木)",
+      "element": "木",
+      "score": 3,
+      "daily_tag": "【卯木日】",
+      "desc": "卯木日",
+      "risk_level": "低"
+    },
+    "chen": {
+      "name_cn": "龙 (辰土)",
+      "element": "土",
+      "score": 3,
+      "daily_tag": "【辰土日】",
+      "desc": "辰土日",
+      "risk_level": "低"
+    },
+    "si": {
+      "name_cn": "蛇 (巳火)",
+      "element": "火",
+      "score": 3,
+      "daily_tag": "【巳火日】",
+      "desc": "巳火日",
+      "risk_level": "低"
+    },
+    "wu": {
+      "name_cn": "马 (午火)",
+      "element": "火",
+      "score": 3,
+      "daily_tag": "【午火日】",
+      "desc": "午火日",
+      "risk_level": "低"
+    },
+    "wei": {
+      "name_cn": "羊 (未土)",
+      "element": "土",
+      "score": 3,
+      "daily_tag": "【未土日】",
+      "desc": "未土日",
+      "risk_level": "低"
+    },
+    "shen": {
+      "name_cn": "猴 (申金)",
+      "element": "金",
+      "score": 3,
+      "daily_tag": "【申金日】",
+      "desc": "申金日",
+      "risk_level": "低"
+    },
+    "you": {
+      "name_cn": "鸡 (酉金)",
+      "element": "金",
+      "score": 3,
+      "daily_tag": "【酉金日】",
+      "desc": "酉金日",
+      "risk_level": "低"
+    },
+    "xu": {
+      "name_cn": "狗 (戌土)",
+      "element": "土",
+      "score": 3,
+      "daily_tag": "【戌土日】",
+      "desc": "戌土日",
+      "risk_level": "低"
+    },
+    "hai": {
+      "name_cn": "猪 (亥水)",
+      "element": "水",
+      "score": 3,
+      "daily_tag": "【亥水日】",
+      "desc": "亥水日",
+      "risk_level": "低"
+    }
+  },
+
+  "scenarios": {
+    "gambling": {
+      "name": "打牌/彩票/麻将",
+      "icon": "🎰",
+      "logic": "根据您的喜忌配置",
+      "good_days": [],
+      "bad_days": [],
+      "advice": {
+        "good": "手气不错，可以适当娱乐。",
+        "neutral": "小玩怡情，不宜过量。",
+        "bad": "今日财运欠佳，不宜赌博。"
+      }
+    },
+    "fitness": {
+      "name": "运动健身",
+      "icon": "💪",
+      "logic": "根据您的喜忌配置",
+      "good_days": [],
+      "bad_days": [],
+      "advice": {
+        "good": "精力充沛，适合锻炼。",
+        "neutral": "适量运动，注意休息。",
+        "bad": "身体状态一般，建议轻度活动。"
+      }
+    },
+    "investment": {
+      "name": "股市/理财投资",
+      "icon": "📈",
+      "logic": "根据您的喜忌配置",
+      "good_days": [],
+      "bad_days": [],
+      "advice": {
+        "good": "判断力强，可以操作。",
+        "neutral": "多看少动，观望为主。",
+        "bad": "思维不够清晰，不宜决策。"
+      }
+    },
+    "social": {
+      "name": "社交/约会",
+      "icon": "🍻",
+      "logic": "根据您的喜忌配置",
+      "good_days": [],
+      "bad_days": [],
+      "advice": {
+        "good": "人缘不错，适合社交。",
+        "neutral": "普通应酬可以，不宜重要场合。",
+        "bad": "容易与人发生冲突，建议独处。"
+      }
+    }
+  }
+}

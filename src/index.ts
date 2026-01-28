@@ -1,18 +1,19 @@
 /**
- * 乙木命主私人订制黄历 - 主入口
- * 生成 2026-2100 年的幸运日历 ICS 文件
+ * 私人订制黄历生成器 - 主入口
+ * 可配置的个人运势日历生成工具
  */
 
 import { getLunarDate } from 'chinese-days';
-import { calculateDailyFortune, DailyFortune } from './core/fortune-calculator';
-import { generateICS, writeICSFile, generateYearlyICS } from './core/ics-generator';
+import { loadFullConfig, FullConfig } from './config';
+import { FortuneCalculator, DailyFortune } from './core/fortune-calculator';
+import {
+  generateICS,
+  writeICSFile,
+  generateYearlyICS,
+  generateDecadeICS,
+  ICSGeneratorOptions
+} from './core/ics-generator';
 import * as path from 'path';
-
-// 配置
-const START_DATE = '2026-01-01';
-const END_DATE = '2100-01-01';
-const OUTPUT_DIR = path.join(__dirname, '..', 'output');
-const FULL_CALENDAR_FILE = 'luck-calendar-full.ics';
 
 /**
  * 生成日期范围内的所有日期
@@ -41,123 +42,181 @@ function getTotalDays(start: string, end: string): number {
 }
 
 /**
- * 主函数
+ * 显示配置信息
  */
-async function main() {
+function displayConfigInfo(config: FullConfig): void {
+  const { app, rules } = config;
+
   console.log('═══════════════════════════════════════════════════════');
-  console.log('         乙木命主 · 私人订制黄历生成器');
+  console.log(`         ${app.name}`);
   console.log('═══════════════════════════════════════════════════════');
   console.log();
-  console.log(`📅 日期范围: ${START_DATE} ~ ${END_DATE}`);
-
-  const totalDays = getTotalDays(START_DATE, END_DATE);
-  console.log(`📊 总天数: ${totalDays.toLocaleString()} 天`);
+  console.log('规则配置信息:');
+  console.log(`   规则名称: ${rules.name}`);
+  console.log(`   命主: ${rules.user_meta.name}`);
+  console.log(`   日元: ${rules.user_meta.day_master.stem}${rules.user_meta.day_master.element} (${rules.user_meta.day_master.strength})`);
+  console.log(`   喜用神: ${rules.user_meta.favorable.join(', ')}`);
+  console.log(`   忌神: ${rules.user_meta.unfavorable.join(', ')}`);
   console.log();
-  console.log('🔄 开始生成运势数据...');
-  console.log();
+  console.log(`日期范围: ${app.date_range.start_date} ~ ${app.date_range.end_date}`);
+}
 
-  const fortunes: DailyFortune[] = [];
-  let processed = 0;
-  let lastPercent = 0;
-
-  const startTime = Date.now();
-
-  for (const dateStr of dateRange(START_DATE, END_DATE)) {
-    try {
-      // 获取农历信息
-      const lunarInfo = getLunarDate(dateStr);
-
-      // 计算运势
-      const fortune = calculateDailyFortune(dateStr, lunarInfo.dayCyl, {
-        lunarYear: lunarInfo.lunarYear,
-        lunarMon: lunarInfo.lunarMon,
-        lunarDay: lunarInfo.lunarDay,
-        lunarMonCN: lunarInfo.lunarMonCN,
-        lunarDayCN: lunarInfo.lunarDayCN,
-        zodiac: lunarInfo.zodiac
-      });
-
-      fortunes.push(fortune);
-    } catch (error) {
-      console.error(`❌ 处理日期 ${dateStr} 时出错:`, error);
-    }
-
-    processed++;
-    const percent = Math.floor((processed / totalDays) * 100);
-    if (percent > lastPercent && percent % 5 === 0) {
-      process.stdout.write(`\r   进度: ${percent}% (${processed.toLocaleString()}/${totalDays.toLocaleString()})`);
-      lastPercent = percent;
-    }
-  }
-
-  const processTime = ((Date.now() - startTime) / 1000).toFixed(2);
-  console.log(`\r   进度: 100% (${processed.toLocaleString()}/${totalDays.toLocaleString()})`);
-  console.log();
-  console.log(`✅ 运势数据生成完成! 用时: ${processTime}s`);
-  console.log();
-
-  // 统计数据
+/**
+ * 显示运势分布统计
+ */
+function displayStatistics(fortunes: DailyFortune[], calculator: FortuneCalculator): void {
   const scoreDistribution = new Map<number, number>();
   for (const f of fortunes) {
     const score = f.totalScore;
     scoreDistribution.set(score, (scoreDistribution.get(score) || 0) + 1);
   }
 
-  console.log('📊 运势分布统计:');
+  console.log('运势分布统计:');
   const sortedScores = [...scoreDistribution.entries()].sort((a, b) => b[0] - a[0]);
   for (const [score, count] of sortedScores) {
     const percent = ((count / fortunes.length) * 100).toFixed(1);
     const bar = '█'.repeat(Math.ceil(parseFloat(percent) / 2));
-    console.log(`   ${score >= 0 ? ' ' : ''}${score}分: ${count.toString().padStart(6)} 天 (${percent.padStart(5)}%) ${bar}`);
+    const level = calculator.getFortuneLevel(score);
+    console.log(`   ${score >= 0 ? ' ' : ''}${score}分 (${level}): ${count.toString().padStart(6)} 天 (${percent.padStart(5)}%) ${bar}`);
   }
   console.log();
+}
 
-  // 生成完整 ICS 文件
-  console.log('📝 生成 ICS 日历文件...');
+/**
+ * 主函数
+ */
+async function main() {
+  // 解析命令行参数
+  const configPath = process.argv[2];
 
-  const fullIcsContent = generateICS(fortunes);
-  const fullIcsPath = path.join(OUTPUT_DIR, FULL_CALENDAR_FILE);
-  writeICSFile(fullIcsContent, fullIcsPath);
-  console.log(`   ✅ 完整日历: ${fullIcsPath}`);
+  try {
+    // 加载配置
+    console.log('正在加载配置...');
+    const config = loadFullConfig(configPath);
+    const { app, rules } = config;
 
-  // 生成按年份分割的文件
-  console.log('   📁 生成年度文件...');
-  const yearlyFiles = generateYearlyICS(fortunes, OUTPUT_DIR);
-  for (const [year, filePath] of yearlyFiles) {
-    console.log(`      - ${year}: ${path.basename(filePath)}`);
+    // 显示配置信息
+    displayConfigInfo(config);
+
+    const startDate = app.date_range.start_date;
+    const endDate = app.date_range.end_date;
+    const totalDays = getTotalDays(startDate, endDate);
+
+    console.log(`总天数: ${totalDays.toLocaleString()} 天`);
+    console.log();
+    console.log('开始生成运势数据...');
+    console.log();
+
+    // 创建运势计算器
+    const calculator = new FortuneCalculator(rules);
+
+    const fortunes: DailyFortune[] = [];
+    let processed = 0;
+    let lastPercent = 0;
+
+    const startTime = Date.now();
+
+    for (const dateStr of dateRange(startDate, endDate)) {
+      try {
+        // 获取农历信息
+        const lunarInfo = getLunarDate(dateStr);
+
+        // 计算运势
+        const fortune = calculator.calculateDailyFortune(dateStr, lunarInfo.dayCyl, {
+          lunarYear: lunarInfo.lunarYear,
+          lunarMon: lunarInfo.lunarMon,
+          lunarDay: lunarInfo.lunarDay,
+          lunarMonCN: lunarInfo.lunarMonCN,
+          lunarDayCN: lunarInfo.lunarDayCN,
+          zodiac: lunarInfo.zodiac
+        });
+
+        fortunes.push(fortune);
+      } catch (error) {
+        console.error(`处理日期 ${dateStr} 时出错:`, error);
+      }
+
+      processed++;
+      const percent = Math.floor((processed / totalDays) * 100);
+      if (percent > lastPercent && percent % 5 === 0) {
+        process.stdout.write(`\r   进度: ${percent}% (${processed.toLocaleString()}/${totalDays.toLocaleString()})`);
+        lastPercent = percent;
+      }
+    }
+
+    const processTime = ((Date.now() - startTime) / 1000).toFixed(2);
+    console.log(`\r   进度: 100% (${processed.toLocaleString()}/${totalDays.toLocaleString()})`);
+    console.log();
+    console.log(`运势数据生成完成! 用时: ${processTime}s`);
+    console.log();
+
+    // 显示统计信息
+    displayStatistics(fortunes, calculator);
+
+    // 准备输出目录
+    const outputDir = path.isAbsolute(app.output.directory)
+      ? app.output.directory
+      : path.join(__dirname, '..', app.output.directory);
+
+    // ICS 生成选项
+    const icsOptions: ICSGeneratorOptions = {
+      calculator,
+      calendarMeta: app.calendar_meta
+    };
+
+    console.log('生成 ICS 日历文件...');
+
+    // 生成完整 ICS 文件
+    if (app.output.generate_full) {
+      const fullIcsContent = generateICS(fortunes, icsOptions);
+      const fullIcsPath = path.join(outputDir, `${app.output.file_prefix}-full.ics`);
+      writeICSFile(fullIcsContent, fullIcsPath);
+      console.log(`   完整日历: ${fullIcsPath}`);
+    }
+
+    // 生成按年份分割的文件
+    if (app.output.generate_yearly) {
+      console.log('   生成年度文件...');
+      const yearlyFiles = generateYearlyICS(fortunes, outputDir, icsOptions);
+      for (const [year, filePath] of yearlyFiles) {
+        console.log(`      - ${year}: ${path.basename(filePath)}`);
+      }
+    }
+
+    // 生成按十年分割的文件
+    if (app.output.generate_decades && app.output.decade_boundaries?.length > 0) {
+      console.log('   生成十年期文件...');
+      const decadeFiles = generateDecadeICS(
+        fortunes,
+        outputDir,
+        icsOptions,
+        app.output.decade_boundaries
+      );
+      for (const [range, filePath] of decadeFiles) {
+        console.log(`      - ${range}: ${path.basename(filePath)}`);
+      }
+    }
+
+    console.log();
+    console.log('═══════════════════════════════════════════════════════');
+    console.log('                    生成完成!');
+    console.log('═══════════════════════════════════════════════════════');
+    console.log();
+    console.log('如何在 Apple Calendar 订阅:');
+    console.log('   1. 将 ICS 文件托管到公开可访问的 URL');
+    console.log('   2. 打开 iPhone/Mac 的日历 App');
+    console.log('   3. 添加订阅日历，输入 ICS 文件的 URL');
+    console.log();
+    console.log('推荐部署方式:');
+    console.log('   - GitHub Pages (免费)');
+    console.log('   - Vercel / Netlify (免费)');
+    console.log('   - 任何静态文件托管服务');
+    console.log();
+
+  } catch (error) {
+    console.error('生成失败:', error);
+    process.exit(1);
   }
-
-  // 生成按10年分割的文件
-  console.log('   📁 生成十年期文件...');
-  const decades = [2026, 2030, 2040, 2050, 2060, 2070, 2080, 2090];
-  for (let i = 0; i < decades.length; i++) {
-    const startYear = decades[i];
-    const endYear = i < decades.length - 1 ? decades[i + 1] : 2100;
-    const decadeFortunes = fortunes.filter(f => {
-      const year = parseInt(f.date.substring(0, 4));
-      return year >= startYear && year < endYear;
-    });
-    const decadeContent = generateICS(decadeFortunes);
-    const decadeFile = path.join(OUTPUT_DIR, `luck-calendar-${startYear}-${endYear - 1}.ics`);
-    writeICSFile(decadeContent, decadeFile);
-    console.log(`      - ${startYear}-${endYear - 1}: ${path.basename(decadeFile)}`);
-  }
-
-  console.log();
-  console.log('═══════════════════════════════════════════════════════');
-  console.log('                    🎉 生成完成!');
-  console.log('═══════════════════════════════════════════════════════');
-  console.log();
-  console.log('📱 如何在 Apple Calendar 订阅:');
-  console.log('   1. 将 ICS 文件托管到公开可访问的 URL');
-  console.log('   2. 打开 iPhone/Mac 的日历 App');
-  console.log('   3. 添加订阅日历，输入 ICS 文件的 URL');
-  console.log();
-  console.log('💡 推荐部署方式:');
-  console.log('   - GitHub Pages (免费)');
-  console.log('   - Vercel / Netlify (免费)');
-  console.log('   - 任何静态文件托管服务');
-  console.log();
 }
 
 main().catch(console.error);

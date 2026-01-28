@@ -1,0 +1,26 @@
+{
+  "$schema": "./app.config.schema.json",
+  "version": "1.0",
+  "name": "私人订制黄历生成器",
+
+  "date_range": {
+    "start_date": "2026-01-01",
+    "end_date": "2100-01-01"
+  },
+
+  "output": {
+    "directory": "output",
+    "file_prefix": "luck-calendar",
+    "generate_full": true,
+    "generate_yearly": true,
+    "generate_decades": true,
+    "decade_boundaries": [2026, 2030, 2040, 2050, 2060, 2070, 2080, 2090]
+  },
+
+  "calendar_meta": {
+    "prodid": "-//YiWood//LuckCalendar//CN",
+    "timezone": "Asia/Shanghai"
+  },
+
+  "rules_config": "./rules/YiWood_Master.json"
+}
